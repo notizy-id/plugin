@@ -1,4 +1,5 @@
 ---
+name: notizy-broadcast
 description: Plans, sends and measures a WhatsApp broadcast in Notizy, including audience, template, cost check and results. Use when the user wants to send a promotion, announcement or reminder to many Notizy contacts, or asks how a broadcast did.
 ---
 

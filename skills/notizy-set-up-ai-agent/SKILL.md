@@ -1,4 +1,5 @@
 ---
+name: notizy-set-up-ai-agent
 description: Sets up a Notizy AI agent that answers customers, from instructions and knowledge to testing and switching it on. Use when the user wants to create a Notizy AI agent or chatbot, or teach one from a website or documents.
 ---
 

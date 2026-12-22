@@ -1,4 +1,5 @@
 ---
+name: notizy-report
 description: Reports how customer service is going in Notizy, such as message volume, waiting conversations, unanswered questions and plan usage. Use when the user asks for a daily, weekly or monthly Notizy summary, or what needs attention in the inbox.
 ---
 

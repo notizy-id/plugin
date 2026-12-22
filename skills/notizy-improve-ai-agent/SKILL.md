@@ -1,4 +1,5 @@
 ---
+name: notizy-improve-ai-agent
 description: Improves an existing Notizy AI agent using the questions it couldn't answer and real conversations. Use when the user says their Notizy AI agent gives wrong, incomplete or off-tone answers, or asks how to make it better.
 ---
 

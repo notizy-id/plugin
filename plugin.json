@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "notizy",
+  "version": "1.1.0",
+  "description": "Manage your Notizy workspace from your AI assistant: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports.",
+  "author": { "name": "Notizy", "email": "support@notizy.id", "url": "https://notizy.id" },
+  "homepage": "https://notizy.id",
+  "repository": "https://github.com/notizy-id/plugin",
+  "license": "ISC",
+  "keywords": ["whatsapp", "customer-support", "inbox", "chatbot", "broadcast", "crm"]
+}

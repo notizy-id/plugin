@@ -6,7 +6,7 @@
     {
       "name": "notizy",
       "source": "./",
-      "description": "Manage your Notizy workspace from Claude: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports."
+      "description": "Manage your Notizy workspace from your AI assistant: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports."
     }
   ]
 }
