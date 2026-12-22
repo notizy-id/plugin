@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notizy": {
+      "type": "http",
+      "url": "https://api.notizy.id/mcp"
+    }
+  }
+}

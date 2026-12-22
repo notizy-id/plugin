@@ -1,0 +1,12 @@
+{
+  "name": "notizy-id",
+  "description": "Official Notizy plugin",
+  "owner": { "name": "Notizy", "email": "support@notizy.id" },
+  "plugins": [
+    {
+      "name": "notizy",
+      "source": "./",
+      "description": "Manage your Notizy workspace from Claude: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports."
+    }
+  ]
+}

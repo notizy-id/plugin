@@ -1,0 +1,15 @@
+{
+  "name": "notizy",
+  "displayName": "Notizy",
+  "version": "1.0.0",
+  "description": "Manage your Notizy workspace from Claude: AI agents and their knowledge, customer conversations, contacts, WhatsApp templates, broadcasts and reports.",
+  "author": { "name": "Notizy", "email": "support@notizy.id", "url": "https://notizy.id" },
+  "homepage": "https://notizy.id",
+  "repository": "https://github.com/notizy-id/plugin",
+  "license": "ISC",
+  "keywords": ["whatsapp", "customer-support", "inbox", "chatbot", "broadcast", "crm"],
+  "documentationUrl": "https://github.com/notizy-id/plugin#readme",
+  "supportUrl": "https://notizy.id",
+  "privacyPolicyUrl": "https://notizy.id/privacy-policy",
+  "termsOfServiceUrl": "https://notizy.id/terms"
+}
