@@ -12,7 +12,7 @@ Reply in the user's language. Write the agent's texts in the language its custom
 3. **Draft the texts and show them**: `business_introduction`, `behavior`, `assign_to_human_condition` and `handover_message`. Customers get these answers without anyone checking, so wait for approval before `create_ai_agent`. A new agent answers nobody yet.
 4. **Add knowledge** with `add_knowledge`:
    - Website: `find_website_pages`, then propose the pages customers ask about (products, prices, shipping, FAQ). Leave out login, cart and legal boilerplate. Each page is one item.
-   - Documents: a public https link to the file. A file on the user's computer can't be uploaded from here; add its text, or have them upload it in the dashboard.
+   - Documents: PDF, Word (.docx), text, Markdown, CSV or image, up to 10 MB each. For a file on the user's device, give them the `upload_url` from `request_file_upload`, wait until they say they are done, then add each `url` from `get_uploaded_files` as it is. A public https link to a file works too.
    - Short facts: one question and answer per item.
 
    Then check with `list_knowledge` that the items are ready.

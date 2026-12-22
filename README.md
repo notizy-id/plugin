@@ -73,6 +73,7 @@ You don't have to type the skill's name. The assistant also has the Notizy tools
 ## Good to know
 
 - **It acts on your real workspace.** Messages and broadcasts reach real customers and can cost money. The skills tell the assistant to show you the text and recipients first; also read what it asks you to approve.
+- **Files on your device:** the assistant gives you a link to a Notizy page where you upload them. The link works for 1 hour, and whoever has it can add files, so don't share it.
 - **Testing an AI agent uses AI credits**, the same as a real answer.
 - **What the assistant reads:** the conversations, contacts and settings your request needs are sent to the AI assistant you use. The plugin itself runs no code on your computer; it only connects to `https://api.notizy.id/mcp`.
 - **Disconnect** at any time in Notizy under Settings → API by deleting the connection's key.
